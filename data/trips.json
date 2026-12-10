@@ -1400,7 +1400,7 @@
     "description": "Seks dage i Barcelona omkring nytår for solorejsende, med dansk rejseleder, hotel i Eixample og nytårsmiddag. Dagsoversigten på siden er muligvis forskudt en dag.",
     "terms": "Afbestilling skriftligt: mere end 90 dage før afrejse mistes depositum på 4.500 kr.; inden for 90 dage mistes hele rejsens pris.",
     "sourceUrl": "https://nadana.dk/nytaarsrejse-til-barcalona/",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "packageType": "Fly + hotel"
   },
   {
@@ -1444,66 +1444,6 @@
     "priceCheckedDate": "2026-12-07",
     "flightIncluded": true,
     "imageUrl": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=237217.jpg"
-  },
-  {
-    "operator": "Egons Rejser",
-    "soloType": "solo-gruppe",
-    "soloPriceBasis": "stated",
-    "pricePerPersonDoubleDKK": null,
-    "singleSupplementDKK": null,
-    "priceIsFrom": false,
-    "groupSize": null,
-    "alternativeDepartures": [],
-    "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Udrejse til Lübeck"
-      },
-      {
-        "day": 2,
-        "title": "Oplevelser i Lübeck og nytårsaften"
-      },
-      {
-        "day": 3,
-        "title": "Godt nytår og hjemrejse"
-      }
-    ],
-    "id": "egons-nytaar-luebeck-2026-12-30",
-    "title": "Ferie alene - Nytår i Lübeck, 3 dage",
-    "country": "Tyskland",
-    "destination": "Lübeck",
-    "tripType": "Busrejse",
-    "departureDate": "2026-12-30",
-    "nights": 2,
-    "days": 3,
-    "board": "Halvpension",
-    "soloPriceDKK": 6498,
-    "flightIncluded": false,
-    "guide": "Dansk rejseleder",
-    "soloNote": "Rejsen er for solorejsende; 2 overnatninger i enkeltværelse er inkluderet i prisen.",
-    "includes": [
-      "Bustur i 4-stjernet turistbus",
-      "2 nætter i enkeltværelse på TRYP by Wyndham Lübeck Aquamarin",
-      "2 x morgenmad, frokost og middag dag 1",
-      "Velkomstdrink",
-      "Nytårsbuffet og fri bar (øl, vand, vin) 19-01",
-      "DJ og dans, bobler og midnatsberliner",
-      "Byvandring i Lübeck",
-      "Rejsegarantifondsafgift"
-    ],
-    "excludes": [
-      "Ingen eksklusioner nævnt"
-    ],
-    "highlights": [
-      "Nytårsaften med buffet og fri bar",
-      "DJ og dans",
-      "Byvandring i Lübeck"
-    ],
-    "description": "Nytår i Lübeck i selskab med andre, der rejser alene. Eget værelse er med i prisen. Normalpris 6.498 kr. (5.999 kr. for Ældre Sagen-medlemmer).",
-    "terms": "Booking via Egons Rejser tlf. 70 20 18 47. Afbestillingsregler fremgår ikke af rejsesiden; se Egons rejsebetingelser.",
-    "sourceUrl": "https://egonsrejser.dk/rejse/ferie-alene-nytaar-lubeck/"
   },
   {
     "id": "sembo-krabi-fly-hotel",
@@ -1730,7 +1670,7 @@
     "description": "Syv nætter med all inclusive på Sal for solorejsende, der gerne vil have selskab. Gruppen mødes til velkomstmøde og fælles middage, og en halvdagstur på øen er med.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/kap-verde-25jan-2027",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "packageType": "Fly + hotel"
   },
   {
@@ -2051,7 +1991,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -2501,13 +2441,13 @@
     "country": "Tyrkiet",
     "destination": "Istanbul",
     "tripType": "Citytrip",
-    "departureDate": "2027-09-30",
+    "departureDate": "2027-03-17",
     "alternativeDepartures": [],
     "nights": 4,
     "days": 5,
     "board": "Morgenmad",
     "soloType": "ingen-tillaeg",
-    "soloPriceDKK": 7550,
+    "soloPriceDKK": 7650,
     "soloPriceBasis": "stated",
     "pricePerPersonDoubleDKK": null,
     "singleSupplementDKK": null,
@@ -2558,16 +2498,12 @@
     "description": "Fem dage i Istanbul for solorejsende med dansk rejseleder, hotel i Sultanahmet og et fælles program med de store seværdigheder.",
     "terms": "Depositum 4.500 kr. Afbestilling mere end 90 dage før afrejse mistes depositum; inden for 90 dage mistes hele rejsens pris.",
     "sourceUrl": "https://nadana.dk/istanbul/",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "packageType": "Fly + hotel",
     "departures": [
       {
         "date": "2027-03-17",
         "priceDKK": 7650
-      },
-      {
-        "date": "2027-09-30",
-        "priceDKK": 7550
       }
     ]
   },
@@ -2642,7 +2578,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -2758,7 +2694,7 @@
     "description": "En uge på Madeira med halvpension og direkte fly fra København. Hotellet ligger i Caniço, og der er fælles måltider og aftenunderholdning på hotellet. Siden er uklar om værelsestypen, så den bør bekræftes hos Spies.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/madeira-29mar-2027",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "packageType": "Fly + hotel"
   },
   {
@@ -3051,7 +2987,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -3382,7 +3318,7 @@
     "description": "Solorejse til Gran Canaria, hvor alle bor i egen lejlighed på et voksenhotel. Halvpension og en heldagsudflugt til øens indre er med i prisen.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/gran-canaria-14-april2027",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "packageType": "Fly + hotel"
   },
   {
@@ -3459,7 +3395,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -3788,7 +3724,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -3857,7 +3793,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -3971,7 +3907,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -4331,7 +4267,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -4832,7 +4768,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -4890,7 +4826,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -5829,7 +5765,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -6259,7 +6195,7 @@
     "description": "Hele den norske kyst frem og tilbage på 12 dage med anløb af 34 havne. Singletilbuddet giver egen kahyt uden det sædvanlige tillæg på udvalgte afgange.",
     "terms": "Depositum 10 %. Kun nye bookinger; tilbuddet er gyldigt til 31. december 2026. Konkrete afgangsdatoer fremgår ikke af siden.",
     "sourceUrl": "https://www.hurtigruten.com/da-dk/tilbud/rejs-alene-uden-tillaeg",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -6297,7 +6233,7 @@
     "description": "Elleve dages rundrejse Bergen-Kirkenes-Trondheim med fuld forplejning. Det er uklart om alle afgange er omfattet af singletilbuddet.",
     "terms": "Depositum 10 %. Kun nye bookinger; tilbuddet er gyldigt til 31. december 2026. Konkrete afgangsdatoer fremgår ikke af siden.",
     "sourceUrl": "https://www.hurtigruten.com/da-dk/tilbud/rejs-alene-uden-tillaeg",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -6335,7 +6271,7 @@
     "description": "Syv dage nordover fra Bergen til Kirkenes med fuld forplejning. Egen kahyt uden tillæg på udvalgte afgange.",
     "terms": "Depositum 10 %. Kun nye bookinger; tilbuddet er gyldigt til 31. december 2026. Konkrete afgangsdatoer fremgår ikke af siden.",
     "sourceUrl": "https://www.hurtigruten.com/da-dk/tilbud/rejs-alene-uden-tillaeg",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -6373,7 +6309,7 @@
     "description": "Seks dage sydover fra Kirkenes til Bergen med fuld forplejning. Egen kahyt uden tillæg på udvalgte afgange; en af de billigste måder at sejle alene på.",
     "terms": "Depositum 10 %. Kun nye bookinger; tilbuddet er gyldigt til 31. december 2026. Konkrete afgangsdatoer fremgår ikke af siden.",
     "sourceUrl": "https://www.hurtigruten.com/da-dk/tilbud/rejs-alene-uden-tillaeg",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -6411,7 +6347,7 @@
     "description": "Femten dages vinterrejse fra Oslo til Nordkap og retur, all inclusive. Siden nævner kun 'udvalgte Signature-rejser', så om tilbuddet gælder skal bekræftes.",
     "terms": "Depositum 10 %. Kun nye bookinger; tilbuddet er gyldigt til 31. december 2026. Konkrete afgangsdatoer fremgår ikke af siden.",
     "sourceUrl": "https://www.hurtigruten.com/da-dk/tilbud/rejs-alene-uden-tillaeg",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -6576,7 +6512,7 @@
     ],
     "description": "En uges ferie på Kreta for singler på 65-80 år med eget værelse på et voksenhotel ved stranden. Programmet har madlavning, vinsmagning, gåture og dans, og værtsparret hjælper gruppen med at lære hinanden at kende.",
     "terms": "1.500 kr. i depositum ved booking; restbeløb forfalder 40 dage før afrejse. Booking kun online. Man bør kunne gå ca. 5 km uden større besvær. Programmet sendes 1-2 uger før afrejse.",
-    "priceCheckedDate": "2026-12-09"
+    "priceCheckedDate": "2026-12-10"
   },
   {
     "id": "spies-romantik-kreta-2027-05-15",
@@ -6653,7 +6589,7 @@
     ],
     "description": "En uges ferie på Kreta for singler på 65-80 år med eget værelse på et voksenhotel ved stranden. Programmet har madlavning, vinsmagning, gåture og dans, og værtsparret hjælper gruppen med at lære hinanden at kende.",
     "terms": "1.500 kr. i depositum ved booking; restbeløb forfalder 40 dage før afrejse. Booking kun online. Man bør kunne gå ca. 5 km uden større besvær. Programmet sendes 1-2 uger før afrejse.",
-    "priceCheckedDate": "2026-12-09"
+    "priceCheckedDate": "2026-12-10"
   },
   {
     "operator": "Egons Rejser",
@@ -6665,7 +6601,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -6725,7 +6661,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-09",
+    "priceCheckedDate": "2026-12-10",
     "itinerary": [
       {
         "day": 1,
@@ -6855,7 +6791,7 @@
     "description": "Fire dage i Harzen i efterårsfarver for solorejsende med eget værelse og dansk rejseleder. Normalpris 5.798 kr. (5.399 kr. for Ældre Sagen-medlemmer).",
     "terms": "Booking via Egons Rejser tlf. 70 20 18 47. Afbestillingsregler fremgår ikke af rejsesiden; se Egons rejsebetingelser.",
     "sourceUrl": "https://egonsrejser.dk/rejse/ferie-alene-efteraarsmagi-i-harzen/",
-    "priceCheckedDate": "2026-12-09"
+    "priceCheckedDate": "2026-12-10"
   },
   {
     "id": "spies-madeira-2027-04-05",
