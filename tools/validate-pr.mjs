@@ -76,7 +76,7 @@ if (head && base) {
     }
     if (o.packageType !== t.packageType) fail(`${t.id}: packageType ændret (${o.packageType} -> ${t.packageType})`);
   }
-  for (const t of removed) if (t.operator === 'Sembo') fail(`Sembo-rejse må ikke fjernes af natjobbet: ${t.id}`);
+  for (const t of removed) if (t.operator === 'Sembo' && !(t.departureDate && t.departureDate <= today)) fail(`Sembo-rejse må kun fjernes af natjobbet når afrejsen er passeret: ${t.id}`);
   if (removed.length > MAX_REMOVED) fail(`${removed.length} rejser fjernet (grænse ${MAX_REMOVED})`);
   if (added.length > MAX_ADDED) fail(`${added.length} rejser tilføjet (grænse ${MAX_ADDED})`);
 
