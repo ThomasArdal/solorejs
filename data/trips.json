@@ -1,45 +1,5 @@
 [
   {
-    "id": "sembo-venedig-fly-hotel",
-    "operator": "Sembo",
-    "title": "Venedig – fly og hotel, 3 nætter",
-    "country": "Italien",
-    "destination": "Venedig",
-    "tripType": "Citytrip",
-    "packageType": "Fly + hotel",
-    "alternativeDepartures": [],
-    "pricePerPersonDoubleDKK": null,
-    "singleSupplementDKK": null,
-    "guide": null,
-    "groupSize": null,
-    "includes": [
-      "Fly København–Venedig og retur",
-      "3 nætter i enkeltværelse"
-    ],
-    "excludes": [],
-    "highlights": [
-      "Direkte fly fra København",
-      "Comfort-enkeltværelse på hotel med topbedømmelse (9,2 af 10)",
-      "Hotellet ligger i Mestre på fastlandet"
-    ],
-    "itinerary": [],
-    "description": "Selvsammensat citytrip til Venedig for én person: direkte fly fra København og tre nætter i enkeltværelse på et højt bedømt hotel i Mestre på fastlandet. Rejsen sættes sammen og bookes hos Sembo. Prisen er den billigste afrejsedag, vi fandt i priskalenderen for december, og værelset kan ikke refunderes.",
-    "terms": "Pris og ledighed skifter dag for dag. Vilkår (fx ikke-refunderbar) vises i Sembos bookingflow.",
-    "departureDate": "2026-12-11",
-    "nights": 3,
-    "days": 4,
-    "board": "Ingen måltider",
-    "soloType": "soegepris",
-    "soloPriceDKK": 2724,
-    "soloPriceBasis": "search",
-    "priceIsFrom": true,
-    "soloNote": "Billigste afrejsedag, vi fandt i Sembos priskalender, for 1 rejsende (Comfort enkeltværelse), hotel: Leonardo Royal Hotel Venedig. Fly: Ryanair, direkte, 19:30 CPH → 21:40 VCE; retur 16:50 → 19:00. Prisen er et øjebliksbillede og kan ændre sig, før du booker.",
-    "sourceUrl": "https://pin.sembo.dk/t/t?a=1970763854&as=2126866054&t=2&tk=1&cupa_sku=sembo%3Adk%3Aadtraction%3Adestination%3A436628&fid=3414&url=https://www.sembo.dk/rejsemaal/venedig-venedig-italien?airport=CPH&affiliate-id=70301",
-    "priceCheckedDate": "2026-11-23",
-    "flightIncluded": true,
-    "imageUrl": "https://images.sembo.travel/ImageService/ImageHandler.ashx?service=sembo&nameOfImage=241140.jpg"
-  },
-  {
     "id": "sembo-amsterdam-fly-hotel",
     "operator": "Sembo",
     "title": "Amsterdam – fly og hotel, 3 nætter",
