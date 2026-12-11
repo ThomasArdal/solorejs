@@ -10,7 +10,7 @@ PACKAGETYPE: describes what is sold, separate from tripType. "Fly + hotel" = fli
 
 DATA RULES: record only facts you actually saw on the page; never invent prices, dates, itineraries or terms; use null when unknown. Write Danish text in your own words (paraphrase, don't copy). Prices are DKK numbers, one person. No images.
 
-SEMBO: trips with operator "Sembo" are maintained by a separate weekly run on the owner's own machine (their prices only appear in a browser search). Never verify, change, add or reprice Sembo trips. The ONLY exception: remove a Sembo trip whose departureDate <= today (expired, no web check needed; also its data/images.json entry), as the validation requires no past departures, and do not count them against the fetch limit or the removal limit.
+SEMBO: trips with operator "Sembo" are maintained by a separate weekly run on the owner's own machine (their prices only appear in a browser search). Never verify, change, remove or add Sembo trips, and do not count them against the fetch limit or the removal limit.
 
 TASK 1 - Verify every existing trip except Sembo trips: fetch its sourceUrl (WebFetch, one at a time, respect robots.txt, no more than ~150 fetches in total (Task 1 and Task 2 together), never log in).
 - Price changed -> update soloPriceDKK (and related price fields) and note old->new.
