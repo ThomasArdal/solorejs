@@ -59,7 +59,7 @@
     "description": "Seks dage i Barcelona omkring nytår for solorejsende, med dansk rejseleder, hotel i Eixample og nytårsmiddag. Dagsoversigten på siden er muligvis forskudt en dag.",
     "terms": "Afbestilling skriftligt: mere end 90 dage før afrejse mistes depositum på 4.500 kr.; inden for 90 dage mistes hele rejsens pris.",
     "sourceUrl": "https://nadana.dk/nytaarsrejse-til-barcalona/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -838,7 +838,7 @@
     "description": "Syv nætter med all inclusive på Sal for solorejsende, der gerne vil have selskab. Gruppen mødes til velkomstmøde og fælles middage, og en halvdagstur på øen er med.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/kap-verde-25jan-2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -1258,7 +1258,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 23.495 kr. mod 16.995 kr. i dobbeltværelse (tillæg 6.500 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/bali/rejser/langtidsferie-med-tid-til-fordybelse/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -1428,7 +1428,7 @@
     "description": "Fastprisrejse i Sri Lanka med kultur, tog, safari og afslutning på stranden. Der er ingen fast dansk rejseleder, men man deler transport og udflugter med andre gæster.",
     "terms": "Depositum 2.500 kr. pr. person. Kun muligt hvis flyet også bookes hos Jysk Rejsebureau. Ikke en gruppetur. Ikke egnet for gangbesværede.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/sri-lanka/faerdigpakket-rejse/sri-lanka-rundrejse-safari-og-strandferie/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse",
     "departures": [
       {
@@ -1865,7 +1865,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 24.695 kr. mod 21.495 kr. i dobbeltværelse (tillæg 3.200 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/thailand/rundrejser-thailand/paa-floder-gennem-oestens-mystik/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -1994,7 +1994,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 17.890 kr. mod 15.790 kr. i dobbeltværelse (tillæg 2.100 kr.). Samme pris på alle tre afgange.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/jordan/rejser/et-historisk-vingesus/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": null,
     "departures": [
       {
@@ -2050,7 +2050,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 77.990 kr. mod 64.990 kr. i dobbeltværelse (tillæg 13.000 kr.). Afgangen 15. marts 2027 er garanteret.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/australien/rundrejser-i-australien/paa-eventyr-i-australien/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": null
   },
   {
@@ -2099,7 +2099,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 49.990 kr. mod 44.990 kr. i dobbeltværelse (tillæg 5.000 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/nepal/rejser/himalayas-hjerte/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -2176,7 +2176,7 @@
     "description": "Fem dage i Istanbul for solorejsende med dansk rejseleder, hotel i Sultanahmet og et fælles program med de store seværdigheder.",
     "terms": "Depositum 4.500 kr. Afbestilling mere end 90 dage før afrejse mistes depositum; inden for 90 dage mistes hele rejsens pris.",
     "sourceUrl": "https://nadana.dk/istanbul/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel",
     "departures": [
       {
@@ -2254,12 +2254,12 @@
     "destination": "San José, Tortuguero, Fortuna, Monteverde og Samara",
     "tripType": "Rundrejse",
     "packageType": "Arrangeret rejse",
-    "departureDate": "2027-03-18",
+    "departureDate": "2027-07-04",
     "nights": 14,
     "days": 15,
     "board": "Morgenmad",
     "soloType": "tillaeg",
-    "soloPriceDKK": 37950,
+    "soloPriceDKK": 37450,
     "soloPriceBasis": "calculated",
     "pricePerPersonDoubleDKK": 29450,
     "singleSupplementDKK": 8500,
@@ -2348,7 +2348,7 @@
     "description": "Femten dages gruppetur i Costa Rica med vulkaner, regnskov og dyreliv og afslutning med strandferie ved Stillehavet. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 8.500 kr.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange, hvor status er forespørg eller udsolgt, er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/costa-rica/faerdigpakket-rejse/costa-rica-vulkaner-strand-og-regnskovens-vilde-dyreliv/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "departures": [
       {
         "date": "2027-03-18",
@@ -2426,7 +2426,7 @@
     "description": "Seksten dages rejse på Yucatán med strand, mayaruiner og lokale madoplevelser. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 8.000 kr.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange, hvor status er forespørg eller udsolgt, er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/mexico/faerdigpakket-rejse/mexico-strandferie-mayaruiner-og-madkultur-paa-yucatan/",
-    "priceCheckedDate": "2026-12-23"
+    "priceCheckedDate": "2026-12-24"
   },
   {
     "id": "jysk-sydthailand-2027-03-19",
@@ -2506,7 +2506,7 @@
     "description": "Seksten dages rejse i Sydthailand med regnskov, kalkstensklipper og strandliv. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 7.000 kr.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange, hvor status er forespørg eller udsolgt, er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/thailand/faerdigpakket-rejse/sydthailand-krabi-koh-phi-phi-og-natur-i-khao-sok-nationalpark/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "departures": [
       {
         "date": "2027-03-19",
@@ -2614,7 +2614,7 @@
     "description": "Seksten dages rejse fra Bangkok gennem jungle og flodland til øerne Koh Chang og Koh Mak. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 5.500 kr.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange, hvor status er forespørg eller udsolgt, er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/thailand/faerdigpakket-rejse/thailand-bangkok-og-oe-hop-paa-koh-chang-og-koh-mak/",
-    "priceCheckedDate": "2026-12-23"
+    "priceCheckedDate": "2026-12-24"
   },
   {
     "id": "stjernegaard-sri-lanka-2027-02-14",
@@ -2660,7 +2660,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 30.490 kr. mod 24.490 kr. i dobbeltværelse (tillæg 6.000 kr.) på 13-dages varianten. Afgangen 14. februar 2027 er udsolgt i 13-dages varianten og er fjernet; 16-dages varianten med strandforlængelse koster 35.490 kr. i enkeltværelse.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/sri-lanka/rundrejse-til-sri-lanka/templer-te-og-safari/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -2741,7 +2741,7 @@
     "description": "Femten dages rejse fra Bangkok gennem jungle og flodland til stranden på Koh Samet. Fast afrejse og fast pris; enkeltværelse mod et singletillæg på 6.500 kr.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange med status forespørg eller udsolgt er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/thailand/faerdigpakket-rejse/thailand-bangkok-jungle-og-strandferie-paa-koh-samet/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "departures": [
       {
         "date": "2027-03-24",
@@ -2767,7 +2767,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -2883,7 +2883,7 @@
     "description": "En uge på Madeira med halvpension og direkte fly fra København. Hotellet ligger i Caniço, og der er fælles måltider og aftenunderholdning på hotellet. Siden er uklar om værelsestypen, så den bør bekræftes hos Spies.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/madeira-29mar-2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -2952,7 +2952,7 @@
     "description": "Tretten dages naturrejse til det nordlige Madagaskar med lemurer, nationalparker og afslutning på Nosy Be. Gruppen er lille (10-17), og rejsen kræver normal kondition.",
     "terms": "Booking via knappen på siden. Ikke egnet for gangbesværede. Afbestillingsvilkår fremgår ikke af siden.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/madagaskar/rejser/madagaskar-lemurernes-land/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -3000,7 +3000,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 34.130 kr. mod 27.630 kr. i dobbeltværelse (tillæg 6.500 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/groenland/rejser/eventyr-paa-isen/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -3057,7 +3057,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 19.990 kr. mod 16.990 kr. i dobbeltværelse (tillæg 3.000 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/balkan/rejser/en-tidsrejse-gennem-sydbalkan/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -3149,7 +3149,7 @@
     "description": "En uges social ferie i Albufeira for dem, der rejser alene, med dansk rejseleder, fælles middage og valgfrie udflugter mod særskilt betaling.",
     "terms": "Depositum 4.500 kr. Afbestilling skriftligt: mere end 90 dage før afrejse mistes depositum; under 90 dage før mistes hele rejsens pris.",
     "sourceUrl": "https://nadana.dk/algarve-portugal-2027/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel",
     "departures": [
       {
@@ -3172,7 +3172,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -3275,7 +3275,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 37.575 kr. mod 31.700 kr. i dobbeltværelse (tillæg 5.875 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/kirgisistan/rejser/paa-sporet-af-silkevejen/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -3416,7 +3416,7 @@
     "description": "Solorejse til Gran Canaria, hvor alle bor i egen lejlighed på et voksenhotel. Halvpension og en heldagsudflugt til øens indre er med i prisen.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/gran-canaria-14-april2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -3493,7 +3493,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -3601,7 +3601,7 @@
     "description": "Uge i Rhodos by i eget værelse med morgenmad og en let fællesskabsramme: fælles morgenmad, velkomstmøde og fællesmiddag første aften. Målgruppen er solorejsende på 50-65 år.",
     "terms": "Depositum 1.500 kr. ved tilmelding; restbeløb forfalder 40 dage før afrejse. Gennemføres ved mindst 10 deltagere.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/rhodos-apr27",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -3662,7 +3662,7 @@
     "description": "En uge i Ayia Napa for solorejsende med halvpension og en heldagsudflugt til bjerglandsbyer og vingård. Siden nævner ved en fejl også et hotel på Lesbos, så hotellet bør bekræftes.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/cypern-19-apr-2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -3841,7 +3841,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 19.990 kr. mod 16.990 kr. i dobbeltværelse (tillæg 3.000 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/skotland/rejser/bonnie-skotland/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -3880,7 +3880,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -3949,7 +3949,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -4063,7 +4063,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -4176,7 +4176,7 @@
     "description": "Syv nætter på Kreta med enkel all inclusive og afrejse fra Aalborg. Siden er uklar om værelsestypen (nævner også en to-rums lejlighed), så den bør bekræftes hos Spies.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/kreta-6maj2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -4259,7 +4259,7 @@
     "description": "Fastprisrejse med fly, hoteller og tog, men uden fast gruppe eller dansk rejseleder, så man bestemmer selv tempoet. Passer til dem, der gerne rejser alene og selv vil styre dagene. Siden har en mulig fejl i antal nætter i Osaka.",
     "terms": "Depositum 2.500 kr. for at reservere pladsen. Hotel og aktiviteter kan kun købes sammen med fly via Jysk Rejsebureau. Ikke en gruppetur; program- og prisændringer forbeholdes.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/japan/faerdigpakket-rejse/japan-tokyo-kyoto-og-idyllisk-natur/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse",
     "departures": [
       {
@@ -4364,7 +4364,7 @@
     "description": "Ti dages rejse fra Johannesburg over Panorama Route til safari i Kruger National Park. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 3.000 kr.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange, hvor status er forespørg eller udsolgt, er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/sydafrika/faerdigpakket-rejse/sydafrika-safari-panorama-route-og-kruger-nationalpark/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "departures": [
       {
         "date": "2027-05-07",
@@ -4455,7 +4455,7 @@
     ],
     "description": "En uges ferie på Kreta for singler på 65-80 år med eget værelse på et voksenhotel ved stranden. Programmet har madlavning, vinsmagning, gåture og dans, og værtsparret hjælper gruppen med at lære hinanden at kende.",
     "terms": "1.500 kr. i depositum ved booking; restbeløb forfalder 40 dage før afrejse. Booking kun online. Man bør kunne gå ca. 5 km uden større besvær. Programmet sendes 1-2 uger før afrejse.",
-    "priceCheckedDate": "2026-12-23"
+    "priceCheckedDate": "2026-12-24"
   },
   {
     "id": "spies-rhodos-2027-05-09",
@@ -4514,7 +4514,7 @@
     "description": "Uge i Rhodos by i eget værelse med halvpension. Gruppen får en smagsudflugt med olivenolie og vin. Ældre Sagen-medlemmer kan få 250 kr. i rabat.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/rhodos-09maj-2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -4592,7 +4592,7 @@
     ],
     "description": "En uges ferie på Kreta for singler på 65-80 år med eget værelse på et voksenhotel ved stranden. Programmet har madlavning, vinsmagning, gåture og dans, og værtsparret hjælper gruppen med at lære hinanden at kende.",
     "terms": "1.500 kr. i depositum ved booking; restbeløb forfalder 40 dage før afrejse. Booking kun online. Man bør kunne gå ca. 5 km uden større besvær. Programmet sendes 1-2 uger før afrejse.",
-    "priceCheckedDate": "2026-12-23"
+    "priceCheckedDate": "2026-12-24"
   },
   {
     "id": "stjernegaard-vestgroenland-2027-05-18",
@@ -4638,7 +4638,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 39.130 kr. mod 31.630 kr. i dobbeltværelse (tillæg 7.500 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/groenland/rejser/eventyrlige-vestgroenland/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -4708,7 +4708,7 @@
     "description": "En uge i Santa Ponsa på Mallorca med fællesskab for solorejsende, halvpension og direkte fly. Der er velkomstmøde, fælles middage ved reserveret bord og en fælles udflugtsdag.",
     "terms": "Depositum 1.500 kr.; restbeløb forfalder 40 dage før afrejse. Gennemføres ved min. 15 deltagere, max 20.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/mallorca-18maj2027",
-    "priceCheckedDate": "2026-12-23"
+    "priceCheckedDate": "2026-12-24"
   },
   {
     "operator": "Egons Rejser",
@@ -4720,7 +4720,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -4835,7 +4835,7 @@
     "description": "Uge i Puerto de Mogán for solorejsende med halvpension og en heldagsudflugt gennem øens bjerge. Hotellet har spa og aktivitetsprogram.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/gran-canaria-19maj2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -4896,7 +4896,7 @@
     "description": "Samme koncept som aprilafgangen: en uge i Ayia Napa som solorejsende med halvpension og en bjergudflugt. Siden er uklar om værelsestypen, så bekræft ved booking.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/cypern-24-maj-2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -4957,7 +4957,7 @@
     "description": "En uge på Sunprime Atlantic View i Playa del Inglés for solorejsende, med halvpension, fællesspisning ved reserverede borde og en heldagsudflugt i øens bjerge.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløbet forfalder 40 dage før afrejse. Afbestillingsvilkår fremgår ikke af siden.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/gran-canaria-26-maj2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -5004,7 +5004,7 @@
     "description": "En uges social ferie på Samos for dem, der rejser alene, med dansk rejseleder og et lille fælles program. Fra-pris 8.899 kr. for den billigste afgang; op til 9.999 kr. i højsæsonen.",
     "terms": "Depositum 4.500 kr. Afbestilling skriftligt: mere end 90 dage før afrejse mistes depositum; under 90 dage før mistes hele rejsens pris.",
     "sourceUrl": "https://nadana.dk/samos-2027/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel",
     "departures": [
       {
@@ -5139,7 +5139,7 @@
     "description": "En uge på Sunprime Atlantic View i Playa del Inglés for solorejsende, med halvpension, fællesspisning ved reserverede borde og en heldagsudflugt i øens bjerge.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløbet forfalder 40 dage før afrejse. Afbestillingsvilkår fremgår ikke af siden.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/gran-canaria-2-juni2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -5208,7 +5208,7 @@
     "description": "Sommerrejse til det centrale Vietnam for solorejsende med dansk rejseleder: Hoi An, Hue og badebyen Da Nang med både program og frie dage.",
     "terms": "Depositum 4.500 kr. Afbestilling skriftligt: mere end 90 dage før afrejse mistes depositum; inden for 90 dage mistes hele rejsens pris.",
     "sourceUrl": "https://nadana.dk/centralvietnam/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -5328,7 +5328,7 @@
     "description": "Sytten dages rundrejse fra Hanoi til Ho Chi Minh City med cruise, nationalpark og kystbyer. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 5.000 kr. Rejsen var tidligere fjernet, men har nu bookbare afgange.",
     "terms": "Varigheden er opgivet som 17 dage; afgangen i juni ligger på 16 kalenderdage. Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange, hvor status er forespørg eller udsolgt, er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/vietnam/faerdigpakket-rejse/vietnam-rundrejse-kultur-og-halong-bay/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "departures": [
       {
         "date": "2027-03-09",
@@ -5419,7 +5419,7 @@
     "description": "Sytten dages tur på Bali og Gili-øerne, der kombinerer natur, kultur og strandliv. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 8.500 kr.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange, hvor status er forespørg eller udsolgt, er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/indonesien/faerdigpakket-rejse/bali-ubud-natur-og-strandferie-paa-gili-oeerne/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "departures": [
       {
         "date": "2027-05-15",
@@ -5457,7 +5457,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -5515,7 +5515,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -5655,7 +5655,7 @@
     "description": "Tretten dages rejse med safari i Masai Mara og Lake Nakuru efterfulgt af strandferie ved Diani Beach. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 5.500 kr.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange, hvor status er forespørg eller udsolgt, er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/kenya/faerdigpakket-rejse/kenya-safari-masai-mara-og-strandferie/",
-    "priceCheckedDate": "2026-12-23"
+    "priceCheckedDate": "2026-12-24"
   },
   {
     "id": "jysk-mauritius-2027-03-20",
@@ -5717,7 +5717,7 @@
     "description": "Tolv dages strandferie på Mauritius med ophold på to resorts og halvpension. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 8.000 kr. Priserne her gælder dobbeltværelse.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange, hvor status er forespørg eller udsolgt, er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/mauritius/faerdigpakket-rejse/mauritius-tropisk-strandferie-laguner-og-luksusfoelelse/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "departures": [
       {
         "date": "2027-03-20",
@@ -5821,7 +5821,7 @@
     "description": "Femten dages tur med safari i det nordlige Tanzania og afslutning med strandferie på Zanzibar. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 6.000 kr.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange, hvor status er forespørg eller udsolgt, er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/tanzania/faerdigpakket-rejse/tanzania-safari-serengeti-og-strandferie-paa-zanzibar/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "departures": [
       {
         "date": "2027-07-10",
@@ -5843,7 +5843,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -5970,7 +5970,7 @@
     "description": "Tretten dages rundrejse gennem Mongoliets stepper og Gobi med ger-overnatninger og dansk rejseleder. Siden oplyser, at programmet og priser for 2027 stadig kan ændre sig. Tillægget for eneværelse er relativt højt.",
     "terms": "Siden angiver, at priser og nyt dagsprogram stadig færdiggøres. Booking via knappen. Ikke egnet for gangbesværede. Bemærk datoafvigelse (16. vs. 17. august) på siden.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/mongoliet/rejser/eventyrlige-mongoliet/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse",
     "departures": [
       {
@@ -6041,7 +6041,7 @@
     "description": "August-afgang til voksenhotel på Gran Canaria, hvor alle bor alene i egen lejlighed med halvpension. Afrejse også fra Aalborg.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/gran-canaria-18aug2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -6054,7 +6054,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -6183,7 +6183,7 @@
     "description": "Elleve dages rundrejse langs Grønlands vestkyst med isfjord, hovedstad og de norrøne spor i syd. Dansk rejseleder og en gruppe på højst 23. Prisen er høj, og enkeltværelsestillægget er også stort.",
     "terms": "Booking via knappen på siden. Ikke egnet for gangbesværede.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/groenland/rejser/inuitkultur-fjord-og-vikingespor-den-store-groenlandsrejse/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse",
     "departures": [
       {
@@ -6241,7 +6241,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 43.985 kr. mod 37.950 kr. i dobbeltværelse (tillæg 6.035 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/peru/rundrejser-til-peru/toppen-af-peru/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -6317,7 +6317,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 79.970 kr. mod 63.900 kr. i dobbeltværelse (tillæg 16.070 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/peru/rundrejser-til-peru/en-rejse-under-himlens-tag-i-andesbjergene/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -6442,7 +6442,7 @@
     "description": "En uge i Calabrien for solorejsende med eget værelse, dansk rejseleder og valgfrie udflugter fra Tropea.",
     "terms": "Depositum 4.500 kr. Afbestilling mere end 90 dage før afrejse mister depositum; inden for 90 dage mistes hele rejsens pris.",
     "sourceUrl": "https://nadana.dk/calabrien-italien-2027/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "departures": [
       {
         "date": "2027-09-27",
@@ -6516,7 +6516,7 @@
     "description": "Uge på Rhodos i oktober for solorejsende med halvpension og en smagsudflugt. Prisen er baseret på alenebrug af dobbeltværelse.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/rhodos-3okt-2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -6564,7 +6564,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 36.990 kr. mod 33.990 kr. i dobbeltværelse (tillæg 3.000 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/madagaskar/rejser-til-madagaskar/ekspedition-i-nordmadagaskar-en-rejse-i-det-ukendte/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -6631,7 +6631,7 @@
     "description": "En uge i Ayia Napa som solorejsende med halvpension og bjergudflugt til Troodos. Afrejse fra København. Siden er uklar om værelsestypen (enkeltbrug af dobbeltværelse mod pool), så bekræft ved booking.",
     "terms": "1.500 kr. i depositum ved tilmelding; restbeløb forfalder 40 dage før afrejse.",
     "sourceUrl": "https://www.spies.dk/grupperejser/ferie-alene-sammen-med-andre/cypern-4-oktober-2027",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Fly + hotel"
   },
   {
@@ -6679,7 +6679,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 40.990 kr. mod 35.990 kr. i dobbeltværelse (tillæg 5.000 kr.) på afgangen 5. oktober 2027.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/kenya/rejser/karen-blixens-kenya/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -6758,7 +6758,7 @@
     "description": "Fjorten dages rejse med start i Athen og ø-hop gennem Kykladerne til Santorini. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 8.500 kr.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation. Afgange, hvor status er forespørg eller udsolgt, er udeladt.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/graekenland/faerdigpakket-rejse/graekenland-athen-oe-hop-og-strandferie-paa-santorini/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "departures": [
       {
         "date": "2027-07-04",
@@ -6848,7 +6848,7 @@
     "description": "Seksten dages rundrejse i Kina med mange afgange, helpension og dansk rejseleder. Gruppen er på 10-25 deltagere. Mange afgange gør det let at finde en dato, der passer.",
     "terms": "Booking via knappen på siden. Visumregler for 2027 er endnu ikke afklaret. Ikke egnet for gangbesværede.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/kina/rejser-til-kina/eventyrlige-kina/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse",
     "departures": [
       {
@@ -6976,7 +6976,7 @@
     "description": "Fire dage i Harzen i efterårsfarver for solorejsende med eget værelse og dansk rejseleder. Normalpris 5.798 kr. (5.399 kr. for Ældre Sagen-medlemmer).",
     "terms": "Booking via Egons Rejser tlf. 70 20 18 47. Afbestillingsregler fremgår ikke af rejsesiden; se Egons rejsebetingelser.",
     "sourceUrl": "https://egonsrejser.dk/rejse/ferie-alene-efteraarsmagi-i-harzen/",
-    "priceCheckedDate": "2026-12-23"
+    "priceCheckedDate": "2026-12-24"
   },
   {
     "id": "nadana-nord-vietnam-2027-10-19",
@@ -7050,7 +7050,7 @@
     "description": "To uger i Nordvietnam for solorejsende med dansk rejseleder: Hanoi, Ninh Binh, krydstogt i Ha Long Bay og afslapning på Cat Ba. Siden har enkelte uoverensstemmelser om antal nætter og flyvetider.",
     "terms": "Depositum 4.500 kr. Afbestilling skriftligt: mere end 90 dage før afrejse mistes depositum; inden for 90 dage mistes hele rejsens pris. Flytider er ikke offentliggjort endnu.",
     "sourceUrl": "https://nadana.dk/nord-vietnam-2027/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -7138,7 +7138,7 @@
     "description": "Ni dages rundrejse for solorejsende gennem Georgien og Armenien med kultur, historie, vin og bjerglandskaber. Rejsen går med dansk rejseleder, 4-stjernede hoteller og eget værelse hele vejen.",
     "terms": "Dækket af Rejsegarantifonden. Afbestillingsvilkår fremgår af Nadanas sider og bør bekræftes ved booking; siden indeholder uoverensstemmende prisafsnit fra andre rejser.",
     "sourceUrl": "https://nadana.dk/georgiaarmenia/",
-    "priceCheckedDate": "2026-12-23"
+    "priceCheckedDate": "2026-12-24"
   },
   {
     "id": "stjernegaard-japan-2027-04-12",
@@ -7214,7 +7214,7 @@
     "description": "Femten dages rundrejse med dansk rejseleder gennem Japans klassiske steder og mindre besøgte egne som Tottori og Matsue. Rejsen kombinerer storbyerne med ryokan, slotte og kunst. Gruppen er på 15-25 personer, så der er gode muligheder for at falde i snak.",
     "terms": "Booking via knappen på siden; ekspeditionsgebyr 295 kr. pr. ordre. Detaljerede afbestillingsregler fremgår ikke af rejsesiden. Ikke egnet for gangbesværede.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/japan/rejser/kejserens-japan/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse",
     "departures": [
       {
@@ -7224,6 +7224,14 @@
       {
         "date": "2027-11-13",
         "priceDKK": 51990
+      },
+      {
+        "date": "2028-03-29",
+        "priceDKK": 52990
+      },
+      {
+        "date": "2028-04-16",
+        "priceDKK": 52990
       }
     ]
   },
@@ -7237,7 +7245,7 @@
     "groupSize": null,
     "alternativeDepartures": [],
     "packageType": "Arrangeret rejse",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "itinerary": [
       {
         "day": 1,
@@ -7336,7 +7344,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 20.995 kr. mod 15.995 kr. i dobbeltværelse (tillæg 5.000 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/bali/rundrejser-bali/paa-sansernes-oe/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -7440,7 +7448,7 @@
     "description": "Seksten dages rundrejse i Himalaya-kongeriget med få, små grupper og dansk rejseleder. Rejsen går gennem de vestlige og centrale dale med klostre, fæstninger og vandreture. Tillægget for eneværelse er moderat i forhold til rejsens pris.",
     "terms": "Booking via knappen på siden. Ikke egnet for gangbesværede. Afbestillingsvilkår fremgår ikke af rejsesiden.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/bhutan/rejser/tordendragens-kongerige/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse",
     "departures": [
       {
@@ -7501,7 +7509,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 74.735 kr. mod 61.990 kr. i dobbeltværelse (tillæg 12.745 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/argentina/rejser/patagonien-iguazuvandfaldene-og-ikoniske-storbyer/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -7579,7 +7587,7 @@
     "description": "Ni dages rundrejse i Oman med helpension og dansk rejseleder, der kombinerer byliv i Muscat med bjerge, forter og ørken. Rejsen er velegnet til alenerejsende, der vil have et fuldt program og en lille gruppe.",
     "terms": "Booking via knappen på siden. Ikke egnet for gangbesværede. Afbestillingsvilkår fremgår ikke af siden.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/oman/rejser/fortryllende-oman/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -7625,7 +7633,7 @@
     "description": "Ti dage på safarilodge i Greater Kruger for solorejsende i lille gruppe. Alt er inkluderet, og der er ingen tillæg for eget værelse.",
     "terms": "Depositum/afbestilling for 2027 er ikke angivet på siden.",
     "sourceUrl": "https://nadana.dk/sydafrika-2027/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -7663,7 +7671,7 @@
     "description": "Hele den norske kyst frem og tilbage på 12 dage med anløb af 34 havne. Singletilbuddet giver egen kahyt uden det sædvanlige tillæg på udvalgte afgange.",
     "terms": "Depositum 10 %. Kun nye bookinger; tilbuddet er gyldigt til 31. december 2026. Konkrete afgangsdatoer fremgår ikke af siden.",
     "sourceUrl": "https://www.hurtigruten.com/da-dk/tilbud/rejs-alene-uden-tillaeg",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -7701,7 +7709,7 @@
     "description": "Elleve dages rundrejse Bergen-Kirkenes-Trondheim med fuld forplejning. Det er uklart om alle afgange er omfattet af singletilbuddet.",
     "terms": "Depositum 10 %. Kun nye bookinger; tilbuddet er gyldigt til 31. december 2026. Konkrete afgangsdatoer fremgår ikke af siden.",
     "sourceUrl": "https://www.hurtigruten.com/da-dk/tilbud/rejs-alene-uden-tillaeg",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -7739,7 +7747,7 @@
     "description": "Syv dage nordover fra Bergen til Kirkenes med fuld forplejning. Egen kahyt uden tillæg på udvalgte afgange.",
     "terms": "Depositum 10 %. Kun nye bookinger; tilbuddet er gyldigt til 31. december 2026. Konkrete afgangsdatoer fremgår ikke af siden.",
     "sourceUrl": "https://www.hurtigruten.com/da-dk/tilbud/rejs-alene-uden-tillaeg",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -7777,7 +7785,7 @@
     "description": "Seks dage sydover fra Kirkenes til Bergen med fuld forplejning. Egen kahyt uden tillæg på udvalgte afgange; en af de billigste måder at sejle alene på.",
     "terms": "Depositum 10 %. Kun nye bookinger; tilbuddet er gyldigt til 31. december 2026. Konkrete afgangsdatoer fremgår ikke af siden.",
     "sourceUrl": "https://www.hurtigruten.com/da-dk/tilbud/rejs-alene-uden-tillaeg",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -7815,7 +7823,7 @@
     "description": "Femten dages vinterrejse fra Oslo til Nordkap og retur, all inclusive. Siden nævner kun 'udvalgte Signature-rejser', så om tilbuddet gælder skal bekræftes.",
     "terms": "Depositum 10 %. Kun nye bookinger; tilbuddet er gyldigt til 31. december 2026. Konkrete afgangsdatoer fremgår ikke af siden.",
     "sourceUrl": "https://www.hurtigruten.com/da-dk/tilbud/rejs-alene-uden-tillaeg",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "packageType": "Arrangeret rejse"
   },
   {
@@ -7862,7 +7870,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 45.775 kr. mod 38.900 kr. i dobbeltværelse (tillæg 6.875 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/brasilien/rejser-til-brasilien/intense-brasilien/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true
   },
   {
@@ -7909,7 +7917,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 42.515 kr. mod 36.990 kr. i dobbeltværelse (tillæg 5.525 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/colombia/rejser-til-colombia/paa-nye-eventyr/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true
   },
   {
@@ -7957,7 +7965,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse koster 69.520 kr. mod 57.900 kr. i dobbeltværelse (tillæg 11.620 kr.) på den billigste afgang.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/peru/rundrejser-til-peru/sydamerika-fra-machu-picchu-til-rio/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -8015,7 +8023,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse i Standard Plus-kahyt koster 76.585 kr. mod 61.990 kr. i dobbeltværelse (tillæg 14.595 kr.). Junior-kahyt koster mere.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/peru/rejser/inkariget-og-galapagos/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true
   },
   {
@@ -8064,7 +8072,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 29.210 kr. mod 24.990 kr. i dobbeltværelse (tillæg 4.220 kr.) på afgangen 2027-01-19. Variant med strandforlængelse (18 dage) koster 43.710 kr. i enkeltværelse på afgangen 2. februar 2027.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/indien/rejser-til-indien/eventyrlige-sydindien/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -8120,13 +8128,9 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 25.990 kr. mod 21.990 kr. i dobbeltværelse (tillæg 4.000 kr.) på afgangen 2027-10-20. Variant med strandforlængelse (18 dage) er dyrere og står på siden med eget enkeltværelsespris.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/vietnam/rejser/indokina-fra-khmer-rouge-til-mekong/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
-      {
-        "date": "2027-02-11",
-        "priceDKK": 27990
-      },
       {
         "date": "2027-10-20",
         "priceDKK": 25990
@@ -8197,7 +8201,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 26.490 kr. mod 20.990 kr. i dobbeltværelse (tillæg 5.500 kr.) på afgangen 2027-03-13.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/egypten/rejser-til-egypten/nefer-nefer/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -8304,7 +8308,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 23.490 kr. mod 18.990 kr. i dobbeltværelse (tillæg 4.500 kr.) på afgangen 2027-03-06. Afgangene i oktober 2027 varer 9 dage.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/egypten/rejser/egyptens-hjerte-cairo-og-krydstogt-paa-nilen/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -8388,7 +8392,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 26.990 kr. mod 20.990 kr. i dobbeltværelse (tillæg 6.000 kr.) på afgangen 2027-11-20.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/egypten/rejser/faraoernes-land/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -8462,7 +8466,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 29.990 kr. mod 24.990 kr. i dobbeltværelse (tillæg 5.000 kr.) på afgangen 2027-02-16. Variant med forlængelse i Phan Thiet (19 dage) er dyrere og står på siden.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/vietnam/rundrejser-vietnam/fra-nord-til-syd/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -8580,7 +8584,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 27.990 kr. mod 23.990 kr. i dobbeltværelse (tillæg 4.000 kr.) på afgangen 2027-03-02. Variant med strandforlængelse (20 dage) er dyrere og står på siden.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/vietnam/rundrejser-vietnam/fra-halong-til-mekong/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -8661,7 +8665,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 20.990 kr. mod 17.990 kr. i dobbeltværelse (tillæg 3.000 kr.) på afgangen 2027-02-27. Variant med strandforlængelse (17 dage) er dyrere og står på siden.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/vietnam/rundrejser-vietnam/det-bedste-af-vietnam/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -8746,7 +8750,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 25.815 kr. mod 20.990 kr. i dobbeltværelse (tillæg 4.825 kr.) på afgangen 2027-03-03.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/indien/rejser-til-indien/nordindiens-mange-perler/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -8805,7 +8809,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 37.605 kr. mod 30.990 kr. i dobbeltværelse (tillæg 6.615 kr.) på afgangen 2027-03-09.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/mexico/rejser-til-mexico/paa-sporet-af-mayaer-og-aztekere/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -8867,7 +8871,7 @@
     "priceIsFrom": true,
     "soloNote": "Enkeltværelse 29.990 kr. mod 24.990 kr. i dobbeltværelse (tillæg 5.000 kr.) på afgangen 2027-03-09. Variant med strandforlængelse (20 dage) er dyrere og står på siden.",
     "sourceUrl": "https://www.stjernegaard-rejser.dk/vietnam/rundrejser-vietnam/fra-sapa-til-mekong/priser-og-datoer/",
-    "priceCheckedDate": "2026-12-23",
+    "priceCheckedDate": "2026-12-24",
     "flightIncluded": true,
     "departures": [
       {
@@ -8965,6 +8969,111 @@
     "description": "Femten dages ø-hop på Filippinerne med ophold i Cebu, Bohol og Siquijor, strandliv og snorkling. Fast afrejse og fast pris; enkeltværelse mod et tillæg på 4.500 kr.",
     "terms": "Fast pris og afrejsedato. Depositum 2.500 kr. ved reservation (depositumsafsnittet viste fejl på siden). Siden angiver ikke selv en rejseleder; ikke en egentlig gruppetur, men transport og udflugter deles med andre gæster. Priserne på siden er lidt uens mellem overskrift og datotabel.",
     "sourceUrl": "https://www.jysk-rejsebureau.dk/filippinerne/faerdigpakket-rejse/oe-hop-bohol-og-strandferie/",
-    "priceCheckedDate": "2026-12-23"
+    "priceCheckedDate": "2026-12-24"
+  },
+  {
+    "id": "nadana-foca-2027-08-14",
+    "operator": "Nadana Tours",
+    "title": "Foça 2027 - Tyrkiets ægæiske kyst for solorejsende 50+",
+    "country": "Tyrkiet",
+    "destination": "Yeni Foça",
+    "tripType": "Solferie",
+    "departureDate": "2027-08-14",
+    "nights": 7,
+    "days": 8,
+    "board": "Morgenmad",
+    "soloType": "ingen-tillaeg",
+    "soloPriceDKK": 9599,
+    "soloPriceBasis": "stated",
+    "pricePerPersonDoubleDKK": 10599,
+    "singleSupplementDKK": 0,
+    "priceIsFrom": true,
+    "soloNote": "Alle deltagere har eget værelse; siden viser ikke separat enkelttillæg (programmet kalder det dobbeltværelse - bekræft hos Nadana). Fra-pris 9.599 kr. i august. Prisen stiger muligvis 500 kr. ved booking efter 1. februar (uklart ordlyd).",
+    "guide": "Dansk rejseleder (navn kommer snart)",
+    "groupSize": "10-12 deltagere, solorejsende 50+",
+    "flightIncluded": true,
+    "includes": [
+      "Fly t/r fra København med Pegasus inkl. bagage",
+      "7 nætter på La Petra Hotel med morgenmad",
+      "Transfers til/fra Izmir lufthavn",
+      "Eget værelse",
+      "2 fællesmiddage",
+      "Dansk rejseleder",
+      "Drikkepenge",
+      "Rejsegarantifonden"
+    ],
+    "excludes": [
+      "Valgfrie udflugter (Pergamon 60 euro, Izmir 55 euro)",
+      "Frokost og øvrige måltider",
+      "Personlige udgifter"
+    ],
+    "highlights": [
+      "Hyggelig havnebyen Yeni Foça",
+      "Udflugt til Pergamon",
+      "Udflugt til Izmir",
+      "Bådtur",
+      "Fællesskab med andre solorejsende"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Fly til Izmir og bus til hotellet"
+      },
+      {
+        "day": 2,
+        "title": "Orienteringstur og velkomstmiddag"
+      },
+      {
+        "day": 3,
+        "title": "Valgfri udflugt til Pergamon"
+      },
+      {
+        "day": 4,
+        "title": "Fri dag"
+      },
+      {
+        "day": 5,
+        "title": "Valgfri udflugt til Izmir"
+      },
+      {
+        "day": 6,
+        "title": "Bådtur"
+      },
+      {
+        "day": 7,
+        "title": "Fri dag og afskedsmiddag"
+      },
+      {
+        "day": 8,
+        "title": "Hjemrejse"
+      }
+    ],
+    "description": "En uge i den lille tyrkiske havneby Yeni Foça ved Det Ægæiske Hav for dig, der rejser alene. Du bor på det lille boutiquehotel La Petra tæt på havnepromenaden, har dansk rejseleder og et fælles program med middage og valgfrie udflugter.",
+    "terms": "Depositum 4.500 kr. Afbestilling skriftligt: mere end 90 dage før afrejse mistes depositum; under 90 dage før mistes hele rejsens pris.",
+    "sourceUrl": "https://nadana.dk/foca/",
+    "priceCheckedDate": "2026-12-24",
+    "packageType": "Fly + hotel",
+    "departures": [
+      {
+        "date": "2027-07-10",
+        "priceDKK": 10599
+      },
+      {
+        "date": "2027-07-17",
+        "priceDKK": 10599
+      },
+      {
+        "date": "2027-08-14",
+        "priceDKK": 9599
+      },
+      {
+        "date": "2027-08-21",
+        "priceDKK": 9599
+      },
+      {
+        "date": "2027-08-28",
+        "priceDKK": 9599
+      }
+    ]
   }
 ]
