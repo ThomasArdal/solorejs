@@ -1,6 +1,6 @@
 // Hjælpefunktioner til /sembo-ugentlig (køres i Chrome på sembo.dk via javascript_tool).
 // Ingen pixelkoordinater: knapper findes på tekst/aria-label, datoer på react-day-pickers aria-label,
-// og priskalenderen læses fra knapperne .price-ribbon-day-tile-button.
+// og priskalenderen læses fra .departure-date-dropdown-experiment (knappen "Sammenlign priser").
 // Gem dem én gang i localStorage (samme oprindelse overlever navigate):
 //   localStorage.sA = A.toString(); localStorage.sB = B.toString(); localStorage.sC = C.toString();
 // Kald derefter:  await (0,eval)('('+localStorage.sA+')')('2027-01-04','2027-01-07',3)
@@ -33,47 +33,57 @@ async function A(DEP, RET, N) {
   return (good ? 'SEARCH ' : 'ERROR ') + dest + ' | ' + dates + ' | ' + pax;
 }
 
-// B: på resultatsiden (ca. 8 s efter Søg). Venter på priser, læser december + januar via månedsknapperne
-//    (.month-description), filtrerer til datoer >= MIN (dagens dato + 14, ISO) og husker billigste i window.__best.
-//    Returnerer 'NOPRICES', hvis kalenderen kun har pladsholdere (fx Venedig 2026-12-14: alle dage "-").
-//    OBS: hårdkodet til december 2026 + januar 2027; ret månedslisten og årstallene, når vinduet flytter sig.
+// B: på resultatsiden (ca. 8 s efter Søg). Åbner "Fleksibel afrejse? Sammenlign priser", læser MIN's måned
+//    og den næste i kalenderen, filtrerer til datoer >= MIN (dagens dato + 14, ISO) og husker billigste i window.__best.
+//    Returnerer 'NOPRICES', hvis der ingen priser er.
 async function B(MIN) {
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  const days = () => [...document.querySelectorAll('button.price-ribbon-day-tile-button')];
-  const MON = { jan: 1, feb: 2, mar: 3, apr: 4, maj: 5, jun: 6, jul: 7, aug: 8, sep: 9, okt: 10, nov: 11, dec: 12 };
-  const parse = () => days().map((b) => { const m = b.innerText.replace(/\s+/g, ' ').match(/^(\d{1,2})\.\s*(\w+)\.\s*([\d.]+)\s*kr/i); if (!m) return null; return { d: +m[1], m: MON[m[2].toLowerCase()], p: +m[3].replace(/\./g, '') }; }).filter(Boolean);
-  const waitPrices = async () => { for (let i = 0; i < 30; i++) { if (parse().length > 5) return true; await sleep(1000); } return false; };
-  if (!(await waitPrices())) return 'NOPRICES';
-  await sleep(1500);
-  const monthBtn = (name) => [...document.querySelectorAll('.month-description')].find((e) => e.innerText.trim().toLowerCase().startsWith(name));
-  const all = []; const seen = new Set();
-  for (const nm of ['december', 'januar']) {
-    const cur = parse(); const curM = cur[0] && cur[0].m; const want = nm === 'december' ? 12 : 1;
-    if (curM !== want) { const mb = monthBtn(nm); if (!mb) continue; (mb.closest('button') || mb).click(); await sleep(7000); await waitPrices(); }
-    for (const x of parse()) {
-      const k = x.m + '-' + x.d; if (seen.has(k)) continue; seen.add(k);
-      const yr = x.m === 12 ? 2026 : 2027;
-      const iso = `${yr}-${String(x.m).padStart(2, '0')}-${String(x.d).padStart(2, '0')}`;
-      if (iso >= MIN) all.push({ iso, p: x.p });
+  const NAMES = ['januar', 'februar', 'marts', 'april', 'maj', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'december'];
+  const trigger = () => [...document.querySelectorAll('button.trigger')].find((b) => /Sammenlign priser/.test(b.innerText));
+  const cal = () => document.querySelector('.departure-date-dropdown-experiment');
+  for (let i = 0; i < 30 && !trigger(); i++) await sleep(1000);
+  if (!trigger()) return 'NOTRIGGER';
+  if (!cal() || !cal().offsetParent) { trigger().click(); await sleep(1500); }
+  const month = () => { const m = cal().innerText.toLowerCase().match(new RegExp('(' + NAMES.join('|') + '),?\\s+(\\d{4})')); return m ? `${m[2]}-${String(NAMES.indexOf(m[1]) + 1).padStart(2, '0')}` : null; };
+  const parse = () => [...cal().querySelectorAll('button.day.selectable')].map((b) => ({ d: +b.querySelector('.date').innerText, p: +((b.querySelector('.price') || {}).innerText || '').replace(/\./g, '') })).filter((x) => x.p > 0);
+  const waitPrices = async () => { for (let i = 0; i < 20; i++) { if (parse().length > 5) break; await sleep(1000); } await sleep(1500); };
+  const go = async (ym) => {
+    for (let i = 0; i < 6 && month() !== ym; i++) {
+      const label = month() < ym ? /^Pil højre/ : /^Pil venstre/;
+      [...cal().querySelectorAll('button')].find((b) => label.test(b.getAttribute('aria-label') || '')).click(); await sleep(1500);
     }
+    await waitPrices(); return month() === ym;
+  };
+  const [y, m] = MIN.split('-').map(Number);
+  const months = [MIN.slice(0, 7), m === 12 ? `${y + 1}-01` : `${y}-${String(m + 1).padStart(2, '0')}`];
+  const all = [];
+  for (const ym of months) {
+    if (!(await go(ym))) continue;
+    for (const x of parse()) { const iso = `${ym}-${String(x.d).padStart(2, '0')}`; if (iso >= MIN) all.push({ iso, p: x.p }); }
   }
+  if (!all.length) return 'NOPRICES';
   all.sort((a, b) => a.p - b.p); window.__best = all[0];
   return JSON.stringify(all.slice(0, 3)) + ' n=' + all.length;
 }
 
-// C: vælger window.__best (JS-klik på dagsknappen virker), venter og returnerer flyvninger, hotel og samlet pris.
+// C: vælger window.__best i kalenderen, trykker Anvend, venter og returnerer flyvninger, hotel og samlet pris.
 //    Tegnene = & ? _ % fjernes fra teksten, ellers blokerer værktøjet svaret ("Cookie/query string data")
 //    (fx hotelnavne som "Marvie Hotel & Health").
 async function C() {
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  const MON = { jan: 1, feb: 2, mar: 3, apr: 4, maj: 5, jun: 6, jul: 7, aug: 8, sep: 9, okt: 10, nov: 11, dec: 12 };
-  const NAMES = ['', 'januar', 'februar', 'marts', 'april', 'maj', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'december'];
-  const days = () => [...document.querySelectorAll('button.price-ribbon-day-tile-button')];
-  const tile = (m, d) => days().find((b) => { const x = b.innerText.replace(/\s+/g, ' ').match(/^(\d{1,2})\.\s*(\w+)\./); return x && +x[1] === d && MON[x[2].toLowerCase()] === m; });
+  const NAMES = ['januar', 'februar', 'marts', 'april', 'maj', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'december'];
   if (!window.__best) return 'NOBEST';
   const [Y, Mo, D] = window.__best.iso.split('-').map(Number);
-  if (!tile(Mo, D)) { const mb = [...document.querySelectorAll('.month-description')].find((e) => e.innerText.trim().toLowerCase().startsWith(NAMES[Mo])); (mb.closest('button') || mb).click(); await sleep(7000); }
-  tile(Mo, D).click(); await sleep(9000);
+  const ym = window.__best.iso.slice(0, 7);
+  const cal = () => document.querySelector('.departure-date-dropdown-experiment');
+  if (!cal() || !cal().offsetParent) { [...document.querySelectorAll('button.trigger')].find((b) => /Sammenlign priser/.test(b.innerText)).click(); await sleep(1500); }
+  const month = () => { const m = cal().innerText.toLowerCase().match(new RegExp('(' + NAMES.join('|') + '),?\\s+(\\d{4})')); return m ? `${m[2]}-${String(NAMES.indexOf(m[1]) + 1).padStart(2, '0')}` : null; };
+  for (let i = 0; i < 6 && month() !== ym; i++) {
+    const label = month() < ym ? /^Pil højre/ : /^Pil venstre/;
+    [...cal().querySelectorAll('button')].find((b) => label.test(b.getAttribute('aria-label') || '')).click(); await sleep(2500);
+  }
+  [...cal().querySelectorAll('button.day.selectable')].find((b) => +b.querySelector('.date').innerText === D).click(); await sleep(600);
+  [...cal().querySelectorAll('button')].find((b) => /^Anvend$/.test(b.innerText.trim())).click(); await sleep(9000);
   const t = document.body.innerText.replace(/\s+/g, ' ').replace(/[=&?_%]/g, ' ');
   const i = t.indexOf('Fly Se andre'); const j = t.indexOf('Oplev det bedste'); const k = t.indexOf('Tilføj destination');
   return (location.href.match(/day=[\d-]+/) || [''])[0] + ' want ' + window.__best.iso + ' ' + window.__best.p + ' | total ' + (t.match(/([\d.]+) kr\. Samlet pris/) || [])[1] + ' || ' + t.slice(i, j > 0 ? j : i + 700) + ' ## ' + t.slice(j > 0 ? j + 90 : 0, k > 0 ? k + 0 : j + 400).slice(0, 260);
